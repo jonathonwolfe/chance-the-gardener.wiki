@@ -1,4 +1,6 @@
 # Import & Export
+Exported 3D gardens can also have their models viewed in a program such as [MeshLab](https://www.meshlab.net), by opening the `.obj` file with it.
+
 ## Exporting
 1. Navigate to the management screen of the type of data you wish to export (scan or 3D garden).
 2. Select which scan/garden you wish to export using the drop-downs.
