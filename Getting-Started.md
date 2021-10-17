@@ -17,7 +17,7 @@ After generating a 3D garden, you can view it in the [3D garden viewer](View-3D-
 
 Both scans and 3D gardens can be exported in their respective management menus:
 - [Manage Scan Results](Manage-Scan-Results)
-- [Manage 3D Gardens](View-3D-Garden)
+- Manage 3D Gardens
 
 These exports can be imported in either menus.
 
@@ -27,7 +27,7 @@ These exports can be imported in either menus.
 1. Download `Demo_Garden.zip` from [v1.0.0](https://github.com/jonathonwolfe/chance-the-gardener/releases/tag/v1.0.0).
 2. Start up and log into the application if you haven't yet.
 3. Open the `3D Garden` menu.
-4. Open the [`Manage 3D Gardens`](View-3D-Garden) menu.
+4. Open the `Manage 3D Gardens` menu.
 5. Click the `Import scan/3D garden` button.
 6. Browse for `Demo_Garden.zip` you downloaded in step 1.
 7. Click the `Import` button to confirm.
