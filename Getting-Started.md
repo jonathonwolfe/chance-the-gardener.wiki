@@ -8,7 +8,7 @@ You can check [Settings](Settings) to see if your detected farm details are corr
 
 The `FarmBot web app` button will launch [FarmBot's official web app](https://my.farmbot.io) in a new window.
 
-Before you can generate a 3D garden, you will first need to [create a scan of your garden](Garden-Scanning).
+Before you can generate a 3D garden, you will first need to [create a scan of your garden](Scan-Garden).
 
 Once you have a scan ready, you can proceed to [generation of a 3D garden](Generate-3D-Garden).  
 You can also view its photos and plant data in [scan management](Manage-Scan-Results).  

@@ -1,5 +1,5 @@
 # Manage Scan Results
-In this menu you can view and photos and plant data of scans you've created.
+In this menu you can view and photos and plant data of [scans you've created](Scan-Garden).
 
 [Importing and exporting](Import-&-Export) can also be done in this menu.
 
