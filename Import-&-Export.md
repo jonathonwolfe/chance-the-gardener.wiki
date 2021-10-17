@@ -1,7 +1,6 @@
-# Import & Export
 Exported 3D gardens can also have their models viewed in a program such as [MeshLab](https://www.meshlab.net), by opening the `.obj` file with it.
 
-## Exporting
+# Exporting
 1. Navigate to the management screen of the type of data you wish to export (scan or 3D garden).
 2. Select which scan/garden you wish to export using the drop-downs.
 3. Click the `Export` button.
@@ -13,7 +12,7 @@ Note that if an export already exists, it will be overwritten.
 
 **Do not attempt to open the file before the export process finishes, as this can corrupt the export file!**
 
-## Importing
+# Importing
 Importing can be done in any management screen, regardless of the type of data being imported (scan or 3D garden).
 1. Navigate to a data management screen.
 2. Click the `Import scan/3D garden` button.
@@ -25,7 +24,7 @@ Importing can be done in any management screen, regardless of the type of data b
 
 Note that if a scan/garden already exists with the same date & time as the one you want to import, **it will be overwritten** with the import data.
 
-### Merging Imports
+## Merging Imports
 When importing data for a user that hasn't logged into the app yet, you will be asked if you wish to merge the import with an existing user.
 
 If you select `No`, a new user will be created in the app, and all future imports for this user will automatically be saved under this user's new account.
