@@ -1,4 +1,3 @@
-# Generate 3D Garden
 Before you can generate a 3D garden, you need to [complete a scan](Scan-Garden).
 
 Generating a 3D garden will take a long amount of time, potentially hours, depending on your hardware specifications.
