@@ -1,4 +1,3 @@
-# Getting Started
 1. Download the [latest release](https://github.com/jonathonwolfe/chance-the-gardener/releases) (`Chance.the.Gardener-win32-x64.zip`).
 2. Extract this ZIP file to a new folder of your choice.
 3. After extraction, run `Chance the Gardener.exe`.
@@ -23,7 +22,7 @@ These exports can be imported in either menus.
 
 [See here for more information on import & exporting data.](Import-&-Export)
 
-## Demo garden quick start
+# Demo garden quick start
 1. Download `Demo_Garden.zip` from [v1.0.0](https://github.com/jonathonwolfe/chance-the-gardener/releases/tag/v1.0.0).
 2. Start up and log into the application if you haven't yet.
 3. Open the `3D Garden` menu.
