@@ -4,7 +4,7 @@ In this menu you can view and photos and plant data of [scans you've created](Sc
 
 Note that deleting scans will **not** delete its respective 3D garden, and vice versa.
 
-## Viewing Photos
+# Viewing Photos
 Select which scan/garden you wish to view the photos of using the drop-downs.  
 You can change your choice inside the photo viewer at any time.
 
