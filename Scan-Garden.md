@@ -1,4 +1,3 @@
-# Scan Garden
 Scanning a garden will take some time, depending on the size of your garden and camera quality.
 
 Please ensure you set aside at least a few hours for the scan, and do not run any other sequences on your Farmbot during this time, as it may interrupt the scan.
@@ -8,7 +7,7 @@ If it is closed before scanning completes, the sequence will continue running on
 
 You can view the scan's progress by simply checking the [official FarmBot web app](https://my.farmbot.io/app/designer/controls), or watching your actual FarmBot in person!
 
-## Scan Settings
+# Scan Settings
 The scan farm size is set to your farm's maximum size to default, but can be changed if you wish to scan a smaller section of your garden.  
 Both values must be at least 100mm.
 
@@ -18,7 +17,7 @@ The default value is `0`, as this is the recommended value for the stock FarmBot
 
 All three values can have their defaults adjusted per user account in [settings](Settings).
 
-## Scan Conditions
+# Scan Conditions
 If the FarmBot is scheduled to scan the garden, please ensure that the garden is in a relatively stable environment. 
 
 This includes:
