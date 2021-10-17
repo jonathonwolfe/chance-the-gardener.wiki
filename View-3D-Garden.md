@@ -1,4 +1,3 @@
-# View 3D Garden
 After navigating to this screen, you can click the `Launch 3D garden viewer` button to launch it in a new window.
 
 Chance the Gardener will remain open upon launching and/or exiting the 3D garden viewer.  
