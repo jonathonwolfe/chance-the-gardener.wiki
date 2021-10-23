@@ -1,5 +1,7 @@
 Exported 3D gardens can also have their models viewed in a program such as [MeshLab](https://www.meshlab.net), by opening the `.obj` file with it.
 
+If you'd like to share your 3D gardens with users who don't have FarmBot accounts, they can view them in a similar process to the [demo garden quick start guide](https://github.com/jonathonwolfe/chance-the-gardener/wiki/Getting-Started#Demo-garden-quick-start).
+
 # Exporting
 1. Navigate to the management screen of the type of data you wish to export (scan or 3D garden).
 2. Select which scan/garden you wish to export using the drop-downs.

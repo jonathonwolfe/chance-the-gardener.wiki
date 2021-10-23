@@ -24,19 +24,18 @@ These exports can be imported in either menus.
 
 # Demo garden quick start
 1. Download `Demo_Garden.zip` from [v1.0.0](https://github.com/jonathonwolfe/chance-the-gardener/releases/tag/v1.0.0).
-2. Start up and log into the application if you haven't yet.
-3. Open the `3D Garden` menu.
-4. Open the `Manage 3D Gardens` menu.
-5. Click the `Import scan/3D garden` button.
-6. Browse for `Demo_Garden.zip` you downloaded in step 1.
-7. Click the `Import` button to confirm.
-8. When asked to `Merge Import`, click the `No` button.
-9. Wait for the import process to finish loading the data.
-10. Click `Back` in the top-left to return to the `3D Garden` menu.
-11. Click the [`View 3D Garden`](View-3D-Garden) button.
-12. Click the `Launch 3D garden viewer` button.
-13. Wait as the garden viewer launches in a new window.
-14. With the `demo_garden` selected in the drop-down, click the `View Garden` button to load it.
-15. After it loads, you're ready to view the demo garden!
+2. Start up the application.
+3. Click the `3D garden demo` button at the bottom of the screen.  
+If you've already logged in, check out [the guide on how to import data](Import-&-Export#Importing).
+4. Click the `Import 3D garden` button.
+5. Browse for `Demo_Garden.zip` you downloaded in step 1.
+6. Click the `Import` button to confirm.
+7. Wait for the import process to finish loading the data.
+8. Click the `Launch 3D garden viewer` button.
+9. Wait as the garden viewer launches in a new window.
+10. With the `demo_user` selected in the drop-down, click the `View Garden` button to load it.
+11. After it loads, you're ready to view the demo garden!
 
 Check the [`3D garden viewer guide`](View-3D-Garden) for more info on using it.
+
+You can also import and view the 3D gardens of other users in the 3D garden demo screen, and they will be imported under the same `demo_user`.
